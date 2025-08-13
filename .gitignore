@@ -1,0 +1,54 @@
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Editors/IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- Node / package managers ---
+front/node_modules/
+back/node_modules/
+**/.pnp
+.pnp.js
+
+# --- Env files (keep examples) ---
+front/.env
+front/.env.*
+back/.env
+back/.env.*
+!.env.example
+!.env*.example
+
+# --- Logs ---
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/pnpm-debug.log*
+**/lerna-debug.log*
+
+# --- Build output / caches ---
+front/dist/
+back/dist/
+**/build/
+**/.cache/
+front/.vite/
+front/.vite-temp/
+**/.turbo
+**/.next/
+**/.nuxt/
+**/.svelte-kit/
+**/.parcel-cache
+**/coverage/
+**/.nyc_output
+**/.eslintcache
+**/.stylelintcache
+**/.tsbuildinfo
+
+# --- Backend generated files ---
+back/csv/
+
+# --- Misc ---
+**/*.local

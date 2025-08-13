@@ -1,0 +1,27 @@
+.visual-console {
+  background: #111;
+  color: rgb(255, 255, 255);
+  padding: 0.5rem;
+  font-family: monospace;
+  font-size: 0.85rem;
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #333;
+
+  &__line {
+    white-space: pre-wrap;
+    word-break: break-word;
+
+    &--info {
+      color: rgb(255, 255, 255);
+    }
+
+    &--success {
+      color: #00ff7f;
+    }
+
+    &--error {
+      color: #ff4c4c;
+    }
+  }
+}
